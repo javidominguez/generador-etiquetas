@@ -1,0 +1,47 @@
+[
+  {
+    "nombre": "APLI 1209",
+    "page_width": 210.0,
+    "page_height": 297.0,
+    "label_width": 38.1,
+    "label_height": 21.2,
+    "rows": 13,
+    "cols": 5,
+    "margin_left": 9.75,
+    "margin_right": 9.75,
+    "margin_top": 10.7,
+    "margin_bottom": 10.7,
+    "horizontal_pitch": 38.1,
+    "vertical_pitch": 21.2
+  },
+  {
+    "nombre": "Avery L7120",
+    "page_width": 210.0,
+    "page_height": 297.0,
+    "label_width": 35.0,
+    "label_height": 35.0,
+    "rows": 7,
+    "cols": 5,
+    "margin_left": 13.5,
+    "margin_right": 13.5,
+    "margin_top": 20.0,
+    "margin_bottom": 20.0,
+    "horizontal_pitch": 37.0,
+    "vertical_pitch": 37.0
+  },
+  {
+    "nombre": "HERMA 10105",
+    "page_width": 210.0,
+    "page_height": 297.0,
+    "label_width": 24.0,
+    "label_height": 24.0,
+    "rows": 10,
+    "cols": 7,
+    "margin_left": 12.0,
+    "margin_right": 12.0,
+    "margin_top": 15.0,
+    "margin_bottom": 15.0,
+    "horizontal_pitch": 27.0,
+    "vertical_pitch": 27.0
+  }
+]
